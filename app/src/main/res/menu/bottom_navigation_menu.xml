@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/tab1"
+        android:iconTint="#3482F8"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_flights"
+        android:icon="@drawable/tab2"
+        android:iconTint="#3482F8"
+        android:title="Flights" />
+
+    <item
+        android:id="@+id/nav_favorites"
+        android:icon="@drawable/tab3"
+        android:iconTint="#3482F8"
+        android:title="Favorites" />
+
+    <item
+        android:id="@+id/nav_chat"
+        android:icon="@drawable/tab4"
+        android:iconTint="#3482F8"
+        android:title="Chat" />
+
+</menu>
